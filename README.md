@@ -6,8 +6,6 @@
 
 A high-performance **N-body gravity simulation engine in C++**, modeling the motion of particles under gravitational forces.
 
-This project focuses on **efficient algorithms, spatial partitioning, and performance optimization**, making it highly relevant for systems and DSA-heavy roles.
-
 ---
 
 ## ✨ Features
