@@ -97,7 +97,7 @@ A high-performance **N-body gravity simulation engine in C++**, modeling the mot
 
 ---
 
-## 🔒 Project Status/Scope
+## 🔒 Project Status / Scope
 
 Core simulation ongoing, optimization and visualization improvements will be continued forever once the core simulation is done.
 
