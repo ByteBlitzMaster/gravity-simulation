@@ -1,22 +1,19 @@
-
-
 # ⚙️ Gravity Simulation Engine (C++)
 
 ## 🚀 Overview
 
-A high-performance **N-body gravity simulation engine in C++**, modeling the motion of particles under gravitational forces.
+A high-performance **N-body gravity simulation engine in C++** that models the motion of particles under gravitational forces.
 
 ---
 
-## ✨ Features
+## 🚀 Features
 
-* 🌌 Real-time N-body simulation
-* ⚡ Optimized force calculations
-* 🧭 2D/3D particle motion support
-* 🎯 Collision handling (optional extension)
-* 📉 Performance optimization for large datasets
-* 🎥 Visualization-ready output
-
+* Real-time N-body simulation
+* Optimized force calculations
+* 2D and 3D particle motion support
+* Optional collision handling
+* Performance optimization for large datasets
+* Visualization-ready output
 
 ---
 
@@ -24,17 +21,17 @@ A high-performance **N-body gravity simulation engine in C++**, modeling the mot
 
 * **Language:** C++
 * **Concepts:** Physics Simulation, Computational Geometry
-* **Tools:** STL, OpenGL / SFML (optional for visualization)
+* **Tools:** STL, OpenGL / SFML *(optional for visualization)*
 
 ---
 
 ## 📖 How It Works
 
-1. Initialize particles with mass, velocity, position
-2. Compute gravitational forces between bodies
-3. Update velocities and positions using time steps
-4. Repeat simulation loop
-5. Render or log results
+1. Initialize particles with mass, velocity, and position.
+2. Compute gravitational forces between bodies.
+3. Update velocities and positions using discrete time steps.
+4. Repeat the simulation loop.
+5. Render or log the results.
 
 ---
 
@@ -42,39 +39,33 @@ A high-performance **N-body gravity simulation engine in C++**, modeling the mot
 
 ### 1. N-Body Simulation
 
-* Simulates interaction between multiple particles
-* Realistic gravitational behavior
+* Simulates interactions between multiple particles
+* Models realistic gravitational behavior
 
----
+### 2. Optimization
 
-### 2. Optimization (Key Highlight 🔥)
-
-* Naive approach: **O(n²)** force calculations
+* Naive implementation: **O(n²)** force calculations
 * Optimized using:
 
   * **Barnes-Hut Algorithm (Quadtree/Octree)**
-  * Reduced complexity to **O(n log n)**
-
----
+  * Reduced computational complexity to **O(n log n)**
 
 ### 3. Spatial Partitioning
 
 * Efficient grouping of nearby bodies
 * Faster force approximation
 
----
+### 4. Physics Engine
 
-### 4. Physics Engine Basics
-
-* Newton’s Law of Gravitation
-* Time integration (Euler / Verlet)
+* Newton's Law of Gravitation
+* Numerical integration using Euler or Verlet methods
 
 ---
 
 ## ⚡ DSA & Systems Focus
 
-* Trees (Quadtrees / Octrees)
-* Complexity optimization
+* Quadtrees and Octrees
+* Algorithmic complexity optimization
 * Memory management in C++
 * Cache-friendly data structures
 
@@ -82,9 +73,9 @@ A high-performance **N-body gravity simulation engine in C++**, modeling the mot
 
 ## 🎯 Key Learnings
 
-* Writing high-performance simulation code
-* Applying DSA in real-world systems
-* Understanding trade-offs between accuracy and performance
+* Building high-performance simulation systems
+* Applying data structures and algorithms to real-world problems
+* Understanding the trade-offs between accuracy and performance
 
 ---
 
@@ -92,13 +83,11 @@ A high-performance **N-body gravity simulation engine in C++**, modeling the mot
 
 * 3D simulation
 * GPU acceleration
-* Collision detection system
+* Collision detection
 * Interactive visualization
 
 ---
 
-## 🔒 Project Status / Scope
+## 🔒 Project Status
 
-Core simulation ongoing, optimization and visualization improvements will be continued forever once the core simulation is done.
-
-
+The core simulation engine is currently under development. Performance optimizations, visualization improvements, and additional features will continue to be developed as the project evolves.
