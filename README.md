@@ -1,8 +1,8 @@
-# ⚙️ Gravity Simulation Engine (C++)
+# ⚙️ Gravity Simulation Engine (Python)
 
 ## 🚀 Overview
 
-A high-performance **N-body gravity simulation engine in C++** that models the motion of particles under gravitational forces.
+A high-performance **N-body gravity simulation engine in Python** that models the motion of particles under gravitational forces.
 
 ---
 
@@ -19,9 +19,9 @@ A high-performance **N-body gravity simulation engine in C++** that models the m
 
 ## 🛠️ Tech Stack
 
-* **Language:** C++
+* **Language:** Python
 * **Concepts:** Physics Simulation, Computational Geometry
-* **Tools:** STL, OpenGL / SFML *(optional for visualization)*
+* **Libraries:** NumPy, Pygame / PyOpenGL *(optional for visualization)*
 
 ---
 
@@ -66,8 +66,9 @@ A high-performance **N-body gravity simulation engine in C++** that models the m
 
 * Quadtrees and Octrees
 * Algorithmic complexity optimization
-* Memory management in C++
-* Cache-friendly data structures
+* Efficient data structures
+* NumPy-based numerical computation
+* Performance profiling and optimization
 
 ---
 
@@ -76,6 +77,7 @@ A high-performance **N-body gravity simulation engine in C++** that models the m
 * Building high-performance simulation systems
 * Applying data structures and algorithms to real-world problems
 * Understanding the trade-offs between accuracy and performance
+* Optimizing computationally intensive Python programs
 
 ---
 
